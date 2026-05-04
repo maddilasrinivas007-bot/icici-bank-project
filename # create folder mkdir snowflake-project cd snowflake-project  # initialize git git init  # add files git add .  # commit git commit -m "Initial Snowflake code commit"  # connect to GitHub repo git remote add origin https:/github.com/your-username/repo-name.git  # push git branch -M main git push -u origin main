@@ -1,0 +1,24 @@
+# create folder
+mkdir snowflake-project
+cd snowflake-project
+
+# initialize git
+git init
+
+# add files
+git add .
+
+# commit
+git commit -m "Initial Snowflake code commit"
+
+# connect to GitHub repo
+git remote add origin https://github.com/your-username/repo-name.git
+
+# push
+git branch -M main
+git push -u origin main
+
+
+
+
+
